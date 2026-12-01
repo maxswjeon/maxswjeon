@@ -193,7 +193,7 @@ function loadNaverAnalytics(id: string): void {
 
 function loadKakaoPixel(id: string): void {
   const trackingWindow = window as TrackingWindow;
-  loadScript('kakao-pixel', 'https://t1.daumcdn.net/kas/static/kp.js', () => {
+  loadScript('kakao-pixel', 'https://t1.kakaocdn.net/kas/static/kp.js', () => {
     trackingWindow.kakaoPixel?.(id).pageView();
   });
 }
