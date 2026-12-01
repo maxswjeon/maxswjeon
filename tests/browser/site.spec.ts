@@ -40,7 +40,7 @@ test('core content is available without JavaScript', async ({ browser, baseURL }
 
 test('no trackers requested before consent or without configured IDs', async ({ page }) => {
   const trackingRequests: string[] = [];
-  page.on('request', r => { if (/googletagmanager|google-analytics|clarity\.ms|wcs\.naver|daumcdn/.test(r.url())) trackingRequests.push(r.url()); });
+  page.on('request', r => { if (/googletagmanager|google-analytics|clarity\.ms|wcs\.naver|kakaocdn/.test(r.url())) trackingRequests.push(r.url()); });
   await page.goto('/ko/');
   await page.waitForLoadState('networkidle');
   expect(trackingRequests).toEqual([]);
