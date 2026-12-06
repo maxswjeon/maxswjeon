@@ -28,7 +28,7 @@ The final 20-test Chromium suite passes after the content, hierarchy, media, loc
 
 ## pnpm migration
 
-The user selected pnpm and gitignore.io. pnpm 12.4.1 is pinned in `package.json`; `pnpm-lock.yaml` replaces the imported npm lockfile. CI, deployment, browser-server commands, and setup instructions use pnpm. Frozen installation, Astro check/build, Node tests, and 16 disposable Git ignore/include checks passed. The generated gitignore.io template is preserved verbatim before project additions, including private-document exclusions and `.env.example` inclusion.
+The user selected pnpm and gitignore.io. pnpm 12.24.0 is pinned in `package.json`; `pnpm-lock.yaml` replaces the imported npm lockfile. CI, deployment, browser-server commands, and setup instructions use pnpm. Frozen installation, Astro check/build, Node tests, and 16 disposable Git ignore/include checks passed. The generated gitignore.io template is preserved verbatim before project additions, including private-document exclusions and `.env.example` inclusion.
 
 ## Profile redesign :: 2026-09-18
 
